@@ -1,7 +1,10 @@
+import Header from "./components/Header";
+
 function App() {
   return (
-    <div className="text-4xl text-green-600 font-bold p-10">
-      Tailwind is Working 🎉
+    <div>
+      <Header />
+      <div className="p-6">Welcome to your Clothing Business App!</div>
     </div>
   );
 }
